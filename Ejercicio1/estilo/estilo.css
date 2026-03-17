@@ -1,0 +1,31 @@
+header{ 
+    background-color: rgb(53, 52, 52);
+    color: white;
+    display: flex;
+    gap: 10px;
+    padding: 14px 20px;
+}
+header div{ 
+    background-color: rgb(255, 0, 0);
+    padding:  2px 8px;
+    border-radius: 30px;
+}
+.texto1{ 
+    margin: 0px;
+    font-size: 14px;
+    margin-inline: 9px;
+    font-family:'Arial Narrow', Arial, sans-serif;
+    padding: 1px 1px;
+}
+.texto2{ 
+    margin: 3px;
+    color: rgb(223, 222, 222);
+    font-family:monospace;
+}
+.div2{ 
+    margin-top: 40px;
+    padding-left: 40px;
+}
+a{ 
+    color: rgb(127, 92, 255);
+}
